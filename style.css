@@ -1,0 +1,104 @@
+/* Genel Ayarlar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Üst Kısım (Header) */
+header {
+  background: #2e7d32; /* koyu yeşil */
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+/* Ürünler Bölümü */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Ürün Kartı */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Görseller */
+.product-image {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 15px;
+}
+
+/* Ürün Başlıkları */
+.product-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+/* Açıklama */
+.product-description {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* Fiyat */
+.product-price {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #e65100;
+}
+
+/* Buton */
+.add-to-cart {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background: #1b5e20;
+}
+
+/* Alt Kısım (Footer) */
+footer {
+  background: #2e7d32;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
